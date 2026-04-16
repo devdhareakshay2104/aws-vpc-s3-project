@@ -1,4 +1,4 @@
-# AWS VPC + EC2 + S3 + IAM Project
+# AWS VPC Infrastructure with EC2 and S3 Integration using IAM Roles
 A complete AWS infrastructure project by Akshay Devdhare
 
 ## Project Overview
