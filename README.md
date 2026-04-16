@@ -22,3 +22,7 @@ A complete AWS infrastructure project by Akshay Devdhare
 - PuTTY for SSH
 - AWS CLI v2
 - Git and GitHub
+
+## Author
+Akshay Devdhare
+Project completed successfully on AWS Free Tier
