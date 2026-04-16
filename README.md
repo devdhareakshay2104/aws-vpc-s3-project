@@ -7,3 +7,10 @@ A complete AWS infrastructure project by Akshay Devdhare
 - S3 Bucket for log file storage
 - IAM Role with GetObject and PutObject
 - IAM User access verification
+
+## Architecture
+- VPC CIDR: 10.0.0.0/16
+- Public Subnet: 10.0.1.0/24 (EC2 lives here)
+- Private Subnet: 10.0.2.0/24 (isolated)
+- Internet Gateway: routes public traffic
+- Route Table: 0.0.0.0/0 to IGW
