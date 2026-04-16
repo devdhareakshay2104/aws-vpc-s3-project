@@ -14,3 +14,5 @@ A complete AWS infrastructure project by Akshay Devdhare
 - Private Subnet: 10.0.2.0/24 (isolated)
 - Internet Gateway: routes public traffic
 - Route Table: 0.0.0.0/0 to IGW
+## Architecture Diagram
+![AWS Architecture](images/architecture-diagram.png)
