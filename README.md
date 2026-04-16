@@ -16,3 +16,9 @@ A complete AWS infrastructure project by Akshay Devdhare
 - Route Table: 0.0.0.0/0 to IGW
 ## Architecture Diagram
 ![AWS Architecture](images/architecture-diagram.png)
+
+## Tools Used
+- AWS VPC, EC2, S3, IAM
+- PuTTY for SSH
+- AWS CLI v2
+- Git and GitHub
